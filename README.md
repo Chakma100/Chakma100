@@ -1,6 +1,6 @@
 # Hi, I'm Nabin Chakma 👋
 
-### Data Analyst | Product Analyst | Aspiring Product Data Scientist
+###  Aspiring Product Data Scientist | Product Analyst |Data Analyst 
 **Turning data into actionable insights and better product decisions.**
 I use SQL, Python, statistics, and data visualization to understand business performance, uncover user behavior patterns, and support data-driven decisions.
 My focus is on solving practical business problems through product analytics, customer behavior analysis, experimentation, and measurable insights.
