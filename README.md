@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Nabin Chakma 👋
 
-<!--
-**Chakma100/Chakma100** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Analyst | Product Analyst | Aspiring Product Data Scientist
+**Turning data into actionable insights and better product decisions.**
+I use SQL, Python, statistics, and data visualization to understand business performance, uncover user behavior patterns, and support data-driven decisions.
+My focus is on solving practical business problems through product analytics, customer behavior analysis, experimentation, and measurable insights.
+## 🚀 What I Bring
+- **Product Analytics:** Activation, engagement, feature adoption, funnel analysis, and retention.
+- **Business Analytics:** KPI measurement, revenue analysis, customer segmentation, and performance analysis.
+- **Experimentation:** A/B testing, hypothesis testing, and causal impact analysis.
+- **Data Analysis:** Data cleaning, exploratory analysis, statistical analysis, and insight generation.
+- **Data Visualization:** Building dashboards and communicating findings through clear visual stories.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
